@@ -13,3 +13,4 @@ KBO 경기별 기록 2021~2025 (3,494경기)
 https://github.com/ppappillo930-cloud/kbo-home-advantage-group21
 원자료: kbo-crowd (KENNYSOFT), 기상청 ASOS
 원 저장소에 라이선스 표기가 없어 CSV는 포함하지 않았다.
+
